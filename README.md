@@ -4,6 +4,10 @@
 
 Practical offline digital tools for cafés, restaurants, takeaway businesses and small teams. This public repository is a product information page, not a software download or an open-source licence. The source code of the developing ManageOne 360 suite is not published here.
 
+## Launch offer — until 8 December 2026
+
+Use code **ONE30** for 30% off eligible paid products through 8 December 2026 (23:59 Athens time). [Shop with the launch code applied](https://fvwx01-f9.myshopify.com/discount/ONE30?redirect=%2Fcollections%2Fmanageone-business-tools). Check the final price at checkout. / Έκπτωση 30% με τον κωδικό ONE30 έως 8/12/2026.
+
 ## Start with a free recipe costing demo
 
 **Free mini calculator:** [Download the coffee supplier price change calculator](https://raw.githubusercontent.com/psaltissec-prog/MANAGEONE/main/free-coffee-cost-calculator.html) (save as HTML and open in a browser; no login or data collection). / Δωρεάν υπολογιστής αλλαγής τιμής καφέ.
