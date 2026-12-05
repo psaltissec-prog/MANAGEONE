@@ -6,6 +6,9 @@ Practical offline digital tools for cafés, restaurants, takeaway businesses and
 
 ## Start with a free recipe costing demo
 
+**Free mini calculator:** [Download the coffee supplier price change calculator](https://raw.githubusercontent.com/psaltissec-prog/MANAGEONE/main/free-coffee-cost-calculator.html) (save as HTML and open in a browser; no login or data collection). / Δωρεάν υπολογιστής αλλαγής τιμής καφέ.
+
+
 If a supplier increases coffee beans from €18/kg to €21/kg, a 20 g dose increases from €0.36 to €0.42 per cup. The difference is €60 for 1,000 cups, before other ingredients, packaging or overheads. Knowing the cost of each portion helps you make informed pricing decisions.
 
 - [Read the free bilingual recipe-cost guide](https://fvwx01-f9.myshopify.com/pages/restaurant-recipe-cost-calculator-guide?utm_source=github&utm_medium=referral&utm_campaign=first_sales)
