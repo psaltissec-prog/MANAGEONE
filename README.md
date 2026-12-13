@@ -13,6 +13,14 @@ Practical offline digital tools for cafés, restaurants, takeaway businesses and
 
 If a supplier increases coffee beans from €18/kg to €21/kg, a 20 g dose increases from €0.36 to €0.42 per cup. The difference is €60 for 1,000 cups, before other ingredients, packaging or overheads. Knowing the cost of each portion helps you make informed pricing decisions.
 
+**Batch prep for 12 cappuccinos · Προετοιμασία για 12 καπουτσίνο**
+
+![Recipe Cost v1.3 batch sheet showing 216 g of coffee and 2,040 ml of milk for 12 cups](media/recipe-cost-batch.png)
+
+The recipe uses 2,040 ml of milk. With 2% recorded waste, the purchase quantity is about 2,082 ml. Για 12 φλιτζάνια χρειάζεσαι 2.040 ml γάλα στη συνταγή. Με φύρα 2% η ποσότητα αγοράς είναι περίπου 2.082 ml.
+
+[Watch the 15-second example · Βίντεο ΕΛ/EN](media/recipe-cost-batch-el-en.mp4) · [Recipe Cost v1.3 στο Shopify](https://fvwx01-f9.myshopify.com/products/manageone-recipe-cost?utm_source=github&utm_medium=referral&utm_campaign=first_sales&utm_content=batch_prep)
+
 - [Read the free bilingual recipe-cost guide](https://fvwx01-f9.myshopify.com/pages/restaurant-recipe-cost-calculator-guide?utm_source=github&utm_medium=referral&utm_campaign=first_sales)
 - [Try the free Recipe Cost demo](https://fvwx01-f9.myshopify.com/products/one-recipe-cost-free-demo?utm_source=github&utm_medium=referral&utm_campaign=first_sales)
 - [Food Cost Pro — calculate yield, waste, margin and target prices](https://fvwx01-f9.myshopify.com/products/one-food-cost-pro?utm_source=github&utm_medium=referral&utm_campaign=first_sales)
