@@ -6,7 +6,9 @@ Practical offline digital tools for cafés, restaurants, takeaway businesses and
 
 ## Start with a free recipe costing demo
 
-**Free mini calculator:** [Download the coffee supplier price change calculator](https://raw.githubusercontent.com/psaltissec-prog/MANAGEONE/main/free-coffee-cost-calculator.html) (save as HTML and open in a browser; no login or data collection). / Δωρεάν υπολογιστής αλλαγής τιμής καφέ.
+[Try the coffee waste example in your browser · Δοκίμασε το παράδειγμα φύρας](https://fvwx01-f9.myshopify.com/products/one-recipe-cost-free-demo?utm_source=github&utm_medium=referral&utm_campaign=first_sales). Open “20% waste” to see how many cups a €12 bag makes. Επίλεξε «Φύρα 20%» για να δεις πόσα φλιτζάνια βγαίνουν και πόσο κοστίζουν οι κόκκοι ανά φλιτζάνι. No sign-up or checkout is needed for this example.
+
+**Offline supplier price calculator · Αλλαγή τιμής προμηθευτή.** [Save the HTML file](https://raw.githubusercontent.com/psaltissec-prog/MANAGEONE/main/free-coffee-cost-calculator.html) using “Save link as…”, then open the saved .html file in your browser. Κάνε δεξί κλικ στον σύνδεσμο, επίλεξε «Αποθήκευση συνδέσμου ως…» και άνοιξε το αρχείο .html στον browser.
 
 
 If a supplier increases coffee beans from €18/kg to €21/kg, a 20 g dose increases from €0.36 to €0.42 per cup. The difference is €60 for 1,000 cups, before other ingredients, packaging or overheads. Knowing the cost of each portion helps you make informed pricing decisions.
