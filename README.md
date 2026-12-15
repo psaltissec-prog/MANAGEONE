@@ -28,6 +28,8 @@ The recipe uses 2,040 ml of milk. With 2% recorded waste, the purchase quantity 
 - [ManageOne Essentials — four separate tools for orders, recipes, shifts and stock](https://fvwx01-f9.myshopify.com/products/manageone-essentials-bundle?utm_source=github&utm_medium=referral&utm_campaign=first_sales)
 - [Browse the business software collection](https://fvwx01-f9.myshopify.com/collections/manageone-business-tools?utm_source=github&utm_medium=referral&utm_campaign=first_sales)
 
+**Delivery commission and break-even · Προμήθεια delivery και νεκρό σημείο** — [Read the worked €10-order example (EN/EL)](delivery-commission-break-even-example.md). Compare direct orders with marketplace orders before setting your prices.
+
 These are independent offline desktop browser downloads. Check each listing for features, compatibility, license and data storage limitations. They are not certified fiscal, tax or payment processing systems. The connected ManageOne 360 suite remains under development.
 
 ## Ελληνικά
