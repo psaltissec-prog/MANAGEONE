@@ -6,7 +6,7 @@ Practical offline digital tools for cafés, restaurants, takeaway businesses and
 
 ## Start with a free recipe costing demo
 
-[Try the coffee waste example in your browser · Δοκίμασε το παράδειγμα φύρας](https://fvwx01-f9.myshopify.com/products/one-recipe-cost-free-demo?utm_source=github&utm_medium=referral&utm_campaign=first_sales). Open “20% waste” to see how many cups a €12 bag makes. Επίλεξε «Φύρα 20%» για να δεις πόσα φλιτζάνια βγαίνουν και πόσο κοστίζουν οι κόκκοι ανά φλιτζάνι. No sign-up or checkout is needed for this example.
+[Try the coffee waste example in your browser · Δοκίμασε το παράδειγμα φύρας](https://fvwx01-f9.myshopify.com/products/one-recipe-cost-free-demo?utm_source=github&utm_medium=referral&utm_campaign=first_sales&utm_content=readme_coffee_waste). Open “20% waste” to see how many cups a €12 bag makes. Επίλεξε «Φύρα 20%» για να δεις πόσα φλιτζάνια βγαίνουν και πόσο κοστίζουν οι κόκκοι ανά φλιτζάνι. No sign-up or checkout is needed for this example.
 
 **Offline supplier price calculator · Αλλαγή τιμής προμηθευτή.** [Save the HTML file](https://raw.githubusercontent.com/psaltissec-prog/MANAGEONE/main/free-coffee-cost-calculator.html) using “Save link as…”, then open the saved .html file in your browser. Κάνε δεξί κλικ στον σύνδεσμο, επίλεξε «Αποθήκευση συνδέσμου ως…» και άνοιξε το αρχείο .html στον browser.
 
@@ -22,7 +22,7 @@ The recipe uses 2,040 ml of milk. With 2% recorded waste, the purchase quantity 
 [Watch the 15-second example · Βίντεο ΕΛ/EN](media/recipe-cost-batch-el-en.mp4) · [Recipe Cost v1.3 στο Shopify](https://fvwx01-f9.myshopify.com/products/manageone-recipe-cost?utm_source=github&utm_medium=referral&utm_campaign=first_sales&utm_content=batch_prep)
 
 - [Read the free bilingual recipe-cost guide](https://fvwx01-f9.myshopify.com/pages/restaurant-recipe-cost-calculator-guide?utm_source=github&utm_medium=referral&utm_campaign=first_sales)
-- [Try the free Recipe Cost demo](https://fvwx01-f9.myshopify.com/products/one-recipe-cost-free-demo?utm_source=github&utm_medium=referral&utm_campaign=first_sales)
+- [Try the free Recipe Cost demo](https://fvwx01-f9.myshopify.com/products/one-recipe-cost-free-demo?utm_source=github&utm_medium=referral&utm_campaign=first_sales&utm_content=readme_catalog)
 - [Food Cost Pro — calculate yield, waste, margin and target prices](https://fvwx01-f9.myshopify.com/products/one-food-cost-pro?utm_source=github&utm_medium=referral&utm_campaign=first_sales)
 - [ManageOne Recipe Cost — calculate recipe costs and plan menu prices](https://fvwx01-f9.myshopify.com/products/manageone-recipe-cost?utm_source=github&utm_medium=referral&utm_campaign=first_sales)
 - [ManageOne Essentials — four separate tools for orders, recipes, shifts and stock](https://fvwx01-f9.myshopify.com/products/manageone-essentials-bundle?utm_source=github&utm_medium=referral&utm_campaign=first_sales)
@@ -42,6 +42,6 @@ These are independent offline desktop browser downloads. Check each listing for 
 
 **Γνώρισε το κόστος σου. Οργάνωσε καλύτερα την επιχείρησή σου.**
 
-Πρακτικά εργαλεία κοστολόγησης συνταγών, αποθήκης, βαρδιών και παραγγελιών για καφέ, εστιατόρια και μικρές επιχειρήσεις. Δοκίμασε πρώτα τη [δωρεάν εφαρμογή κοστολόγησης](https://fvwx01-f9.myshopify.com/products/one-recipe-cost-free-demo?utm_source=github&utm_medium=referral&utm_campaign=first_sales) ή διάβασε τον [δωρεάν οδηγό](https://fvwx01-f9.myshopify.com/pages/restaurant-recipe-cost-calculator-guide?utm_source=github&utm_medium=referral&utm_campaign=first_sales). Οι εφαρμογές λειτουργούν τοπικά σε υπολογιστή και δεν αποτελούν πιστοποιημένο φορολογικό σύστημα. Η πλήρης πλατφόρμα βρίσκεται σε ανάπτυξη.
+Πρακτικά εργαλεία κοστολόγησης συνταγών, αποθήκης, βαρδιών και παραγγελιών για καφέ, εστιατόρια και μικρές επιχειρήσεις. Δοκίμασε πρώτα τη [δωρεάν εφαρμογή κοστολόγησης](https://fvwx01-f9.myshopify.com/products/one-recipe-cost-free-demo?utm_source=github&utm_medium=referral&utm_campaign=first_sales&utm_content=readme_el_intro) ή διάβασε τον [δωρεάν οδηγό](https://fvwx01-f9.myshopify.com/pages/restaurant-recipe-cost-calculator-guide?utm_source=github&utm_medium=referral&utm_campaign=first_sales). Οι εφαρμογές λειτουργούν τοπικά σε υπολογιστή και δεν αποτελούν πιστοποιημένο φορολογικό σύστημα. Η πλήρης πλατφόρμα βρίσκεται σε ανάπτυξη.
 
 [ONE Software — Shopify store](https://fvwx01-f9.myshopify.com/?utm_source=github&utm_medium=referral&utm_campaign=first_sales)
