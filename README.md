@@ -30,6 +30,12 @@ The recipe uses 2,040 ml of milk. With 2% recorded waste, the purchase quantity 
 
 **Delivery commission and break-even · Προμήθεια delivery και νεκρό σημείο** — [Read the worked €10-order example (EN/EL)](delivery-commission-break-even-example.md). Compare direct orders with marketplace orders before setting your prices.
 
+**Opening the Essentials Bundle · Πρώτο άνοιγμα του Essentials**
+
+Extract the downloaded bundle and open `START_HERE.txt`. Extract the ZIP for the tool you want, then open its `OPEN_ME.html` in desktop Chrome. For the recipe calculator, choose `manageOne_Recipe_Cost_v1_3.zip`. Each tool includes its own English and Greek instructions and licence.
+
+Αποσυμπίεσε το πακέτο και διάβασε το `START_HERE.txt`. Μέσα θα βρεις τέσσερα ZIP. Για κοστολόγηση, αποσυμπίεσε το `manageOne_Recipe_Cost_v1_3.zip` και άνοιξε το `OPEN_ME.html` σε Chrome υπολογιστή. Οι ελληνικές οδηγίες βρίσκονται στο `ODIGIES_EL.txt` του εργαλείου.
+
 These are independent offline desktop browser downloads. Check each listing for features, compatibility, license and data storage limitations. They are not certified fiscal, tax or payment processing systems. The connected ManageOne 360 suite remains under development.
 
 ## Ελληνικά
